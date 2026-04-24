@@ -1,0 +1,21 @@
+{
+  "name": "PlantGuard AI - Plant Disease Detection",
+  "short_name": "PlantGuard",
+  "description": "AI-powered plant disease detection system. Detect 38+ diseases from leaf photos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0f0d",
+  "theme_color": "#16a34a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["agriculture", "medical", "utilities"],
+  "lang": "en",
+  "dir": "ltr"
+}
